@@ -1,0 +1,38 @@
+{
+  "name": "claude-code-self-tracker",
+  "version": "0.1.0",
+  "description": "Self-tracking and optimization system for Claude Code agents",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/mcp-server/index.ts",
+    "start": "node dist/mcp-server/index.js",
+    "setup-mcp": "node scripts/setup-mcp.js",
+    "test": "vitest",
+    "db:init": "node scripts/init-db.js"
+  },
+  "keywords": [
+    "claude-code",
+    "mcp",
+    "self-tracking",
+    "optimization",
+    "ai-agents"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "better-sqlite3": "^11.0.0",
+    "uuid": "^10.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^22.0.0",
+    "@types/uuid": "^10.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
